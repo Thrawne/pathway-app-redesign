@@ -1,14 +1,16 @@
 {
   "expo": {
-    "name": "pathway-app",
+    "name": "Pathway",
     "slug": "pathway-app",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
     "scheme": "pathwayapp",
-    "userInterfaceStyle": "automatic",
+    "userInterfaceStyle": "light",
     "ios": {
-      "icon": "./assets/expo.icon"
+      "icon": "./assets/images/icon.png",
+      "bundleIdentifier": "com.pathway.app",
+      "supportsTablet": false
     },
     "android": {
       "adaptiveIcon": {
@@ -28,9 +30,9 @@
       [
         "expo-splash-screen",
         {
-          "backgroundColor": "#208AEF",
-          "image": "./assets/images/splash-icon.png",
-          "imageWidth": 76
+          "backgroundColor": "#F6F0FF",
+          "image": "./assets/images/splash-logo.png",
+          "imageWidth": 188
         }
       ]
     ],
